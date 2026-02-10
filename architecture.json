@@ -1,0 +1,77 @@
+{
+  "book_id": "romantic-german-gothic-gender-dynamics",
+  "title": "The Woolen Silence of Sturmhafen",
+  "tagline": "A woman's perilous inheritance in a remote Black Forest castle forces her to navigate the gothic shadows of legacy, isolation, and a baron's grudging hospitality.",
+  "target_words": 77656,
+  "actual_words": 77656,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Inheritance and Entrapment",
+    "Isolation in the Sublime",
+    "The Gendered Gothic",
+    "The Currency of Secrets"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "A Shattered Spine of Oak",
+      "words": 6471
+    },
+    {
+      "ch": 2,
+      "title": "The Grudging Dawn",
+      "words": 6471
+    },
+    {
+      "ch": 3,
+      "title": "A Foundation of Smoke",
+      "words": 6471
+    },
+    {
+      "ch": 4,
+      "title": "The Vellum Gauntlet",
+      "words": 6471
+    },
+    {
+      "ch": 5,
+      "title": "Delegation of Wolves",
+      "words": 6471
+    },
+    {
+      "ch": 6,
+      "title": "The Woolen Silence",
+      "words": 6471
+    },
+    {
+      "ch": 7,
+      "title": "A Schematic of the Cage",
+      "words": 6471
+    },
+    {
+      "ch": 8,
+      "title": "The Prism of Pain",
+      "words": 6471
+    },
+    {
+      "ch": 9,
+      "title": "A Currency of Scent",
+      "words": 6471
+    },
+    {
+      "ch": 10,
+      "title": "The Coffee Mirror",
+      "words": 6471
+    },
+    {
+      "ch": 11,
+      "title": "The Metallic Dust",
+      "words": 6471
+    },
+    {
+      "ch": 12,
+      "title": "The Gentle Deceleration",
+      "words": 6471
+    }
+  ]
+}
